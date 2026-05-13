@@ -1,0 +1,32 @@
+                                   precision    recall  f1-score   support
+
+                            ARSON     0.9990    0.9990    0.9990       966
+                          ASSAULT     1.0000    0.9992    0.9996     51331
+                          BATTERY     0.9991    0.9995    0.9993    101582
+                         BURGLARY     1.0000    0.9994    0.9997     22146
+CONCEALED CARRY LICENSE VIOLATION     0.8731    1.0000    0.9323       530
+                  CRIMINAL DAMAGE     0.9997    0.9991    0.9994     62391
+          CRIMINAL SEXUAL ASSAULT     1.0000    0.9971    0.9985      3742
+                CRIMINAL TRESPASS     0.9907    0.9989    0.9948     11993
+               DECEPTIVE PRACTICE     0.9999    0.9970    0.9985     34946
+                         HOMICIDE     0.9898    1.0000    0.9949      1163
+ INTERFERENCE WITH PUBLIC OFFICER     1.0000    0.9974    0.9987      1918
+                     INTIMIDATION     0.9974    0.9921    0.9948       382
+                       KIDNAPPING     0.9864    1.0000    0.9932       218
+             LIQUOR LAW VIOLATION     0.9578    1.0000    0.9784       454
+              MOTOR VEHICLE THEFT     1.0000    0.9992    0.9996     44519
+                        NARCOTICS     0.9998    0.9979    0.9988     15567
+                        OBSCENITY     0.9556    1.0000    0.9773       129
+       OFFENSE INVOLVING CHILDREN     1.0000    0.9948    0.9974      3687
+                    OTHER OFFENSE     0.9998    0.9977    0.9987     38837
+                     PROSTITUTION     0.9369    0.9647    0.9506       539
+           PUBLIC PEACE VIOLATION     0.9522    0.9950    0.9731      2382
+                          ROBBERY     0.9978    0.9999    0.9988     16275
+                      SEX OFFENSE     0.9836    0.9963    0.9899      2951
+                         STALKING     1.0000    1.0000    1.0000      1265
+                            THEFT     0.9999    0.9994    0.9997    130931
+                WEAPONS VIOLATION     1.0000    0.9988    0.9994     14752
+
+                         accuracy                         0.9989    565596
+                        macro avg     0.9853    0.9970    0.9909    565596
+                     weighted avg     0.9990    0.9989    0.9989    565596

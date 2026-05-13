@@ -1,0 +1,23 @@
+# datasets
+data/
+
+# models
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# processed files
+*.pkl
+*.parquet
+*.h5
+
+# logs
+logs/
+
+# python
+__pycache__/
+*.pyc
+
+# notebook cache
+.ipynb_checkpoints/
